@@ -10,11 +10,13 @@ El servidor Python recibe las matrices y genera imágenes táctiles en formato P
 ## Librerías utilizadas
 
 Para C++:
+
 nlohmann/json
 
 libcurl
 
 Para Python:
+
 Flask
 
 NumPy
