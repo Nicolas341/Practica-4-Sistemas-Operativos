@@ -4,22 +4,27 @@
 
 Este proyecto implementa un sistema cliente-servidor para el procesamiento de imágenes táctiles procedentes de un sensor robótico.
 El cliente en C++ lee matrices 16×16 almacenadas en un archivo JSON, valida su estructura, aplica interpolación bilineal para obtener matrices de 128×128 y envía los datos a un servidor Python mediante HTTP.
+
 El servidor Python recibe las matrices y genera imágenes táctiles en formato PNG, usando Matplotlib.
 
 ## Librerías utilizadas
 
 Para C++:
 nlohmann/json
+
 libcurl
 
 Para Python:
 Flask
+
 NumPy
+
 Matplotlib
 
 ## Compilación
 
 El cliente C++ se compila con:
+
 g++ main.cpp json_reader.cpp matrix_utils.cpp interpolation.cpp http_client.cpp -o tactile -lcurl
 
 ## Ejecución
